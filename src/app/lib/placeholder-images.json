@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "An illustration of two people having a conversation, with speech bubbles.",
+      "imageUrl": "https://picsum.photos/seed/10/600/400",
+      "imageHint": "people talking"
+    }
+  ]
+}
