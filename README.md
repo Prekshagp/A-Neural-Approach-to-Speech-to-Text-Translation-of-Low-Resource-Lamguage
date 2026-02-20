@@ -1,6 +1,6 @@
 # Konkani Vakya 🌍
 
-![Konkani Vakya Hero](https://images.unsplash.com/photo-1610448721566-47369c768e70?q=80&w=1000&auto=format&fit=crop)
+
 
 **Konkani Vakya** is a modern, AI-powered web application designed to bridge the gap between spoken Konkani and written English. Using advanced linguistic AI patterns, it transcribes Konkani speech and provides accurate English translations, empowering users to learn and preserve the Konkani language.
 
